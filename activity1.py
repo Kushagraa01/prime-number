@@ -1,4 +1,4 @@
- #from math import sqrt
+#from math import sqrt
 import math
 number=int(input("Enter a number :"))
 
